@@ -79,3 +79,26 @@ The total of all three values should equal **100%**. If not, Foxhaven will auto-
   - `MinFog` – Minimum density
   - `MaxFog` – Maximum density
   - If `MinFog` and `MaxFog` are equal, fog will always render at that exact density.
+
+## `eatingAndDrinkingSettings`
+
+Controls whether players can consume food/drink while wearing face‑blocking gear.
+
+- **`isRestrictionEnabled`**
+  - `true` *(default)* – The player **must have their mouth accessible** to eat or drink.
+    - If either the **head slot** or **face/mask slot** item blocks the mouth, the action is denied until it’s removed or swapped.
+    - Loose/open coverings that leave the mouth exposed won’t block eating/drinking.
+    - Both slots are checked: if *either* obstructs, no eating/drinking.
+  - `false` – Vanilla-style: you can always consume regardless of gear.
+
+---
+
+## `inventorySettings`
+
+Defines when players can access the cargo of worn bags and backpacks.
+
+- **`isRestrictedBagAccessEnabled`**
+  - `true` *(default)* – **Backpacks on your back are NOT accessible.** You need to:
+    - Take the backpack in **hands** or drop it.
+    - **Small shoulder/waist/slung bags & pouches** stay accessible at all times (treated as always-within-reach gear).
+  - `false` – Vanilla behaviour: any worn bag can be opened whenever.
