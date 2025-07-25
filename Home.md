@@ -1,31 +1,5 @@
 # Foxhaven
 
-Welcome to Foxhaven, a custom DayZ map featuring a summer-themed terrain that blends a Vanilla-style atmosphere with all the DayZ features, new custom ones and unique landmarks like islands, volcanoes, and interior seas.
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/663068bf-b2f9-4c70-a903-f24ddefceb7d" alt="Foxhaven Screenshot 1" width="32%"/>
-  <img src="https://github.com/user-attachments/assets/560cf8ea-bda9-46e6-ad58-4ae884bb0885" alt="Foxhaven Screenshot 2" width="32%"/>
-  <img src="https://github.com/user-attachments/assets/540228a7-df0c-40d7-8e10-cef75dcf1ae6" alt="Foxhaven Screenshot 3" width="32%"/>
-  <img src="https://github.com/user-attachments/assets/74aa5e3e-fe48-4659-afc4-a61427318453" alt="Foxhaven Screenshot 4" width="65%"/>
-  <img src="https://github.com/user-attachments/assets/e958ef1b-fb62-4d35-8441-653072801d30" alt="Foxhaven Screenshot 5" width="32%"/>
-</p>
-
----
-
-## Who is this GitHub for?
-
-> ### **❌ For Players**
-> This GitHub repository is intended for server owners and modders. If you're a player looking for servers, news, and community, please join our Discord!
->
-> **[➡️ Join the Official Foxhaven Discord](https://discord.gg/SgNhCNtb5N)**
-
-> ### **✅ For Server Admins & Modders**
-> Welcome! This repository contains all the necessary files and documentation to set up and customize your own Foxhaven server. We highly recommend joining the Discord as well!
-> 
-> **[➡️ Join the Official Foxhaven Discord](https://discord.gg/SgNhCNtb5N)**
-
----
-
 ## Server Setup Guide (Beta Phase)
 
 This guide will walk you through setting up the core gameplay mechanics for your Foxhaven server. As the map is in beta, the primary configuration is handled through the `Config.json` file. Future updates will include distinct mission files, central economy files, and more, which will be added to this repository.
