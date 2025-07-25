@@ -1,10 +1,8 @@
-# Foxhaven
-
-## Server Setup Guide (Beta Phase)
+# Server Setup Guide (Beta Phase)
 
 This guide will walk you through setting up the core gameplay mechanics for your Foxhaven server. As the map is in beta, the primary configuration is handled through the `Config.json` file. Future updates will include distinct mission files, central economy files, and more, which will be added to this repository.
 
-### Step 1: Choose Your Gameplay Preset
+## Step 1: Choose Your Gameplay Preset
 
 Foxhaven comes with two main presets. Choose the one that best fits your server's desired experience.
 
@@ -13,65 +11,65 @@ Foxhaven comes with two main presets. Choose the one that best fits your server'
 
 > Of course, feel free to customize it as you see fit
 
-### Step 2: Setup your serverDZ.cfg
+## Step 2: Setup your serverDZ.cfg
 
 Your serverDZ.cfg needs to be concomitent to your server init.c time management. By default, Foxhaven is meant to boot on July 1st and will circle back every July 21st. You are free to change this to change sunrise, sunset times, sun angle, and temperatures (configurable in cfggameplay.json ; see step 3).
 
-### Step 3: Copy the Mission Files of your Choice
+## Step 3: Copy the Mission Files of your Choice
 
 Copy the entire `mpmissions/dayzOffline.foxhaven/` folder [🌐 from your chosen preset](https://github.com/auxolives/Foxhaven/tree/main/server) and past it in your server's `mpmissions/` folder.
 
 > No weather.xml? Yes, the weather is handled in the `profile/Foxhaven/config.json` ; see step 4.
 
-### Step 4: Configure `Config.json`
+## Step 4: Configure `Config.json`
 
 Copy the entire `profiles/Foxhaven/` folder [🌐 from your chosen preset](https://github.com/auxolives/Foxhaven/tree/main/server) and past it in your server's `profiles/` folder. Or just launch the server once to automatically generate it and adjust it accordingly.
 
-#### Important Configuration Notes
+### Important Configuration Notes
 
 * **Error Handling:** If your `Config.json` has a syntax error, the server will **not** crash. It will log the error and load default values for that session. To fix this, you can delete your `Config.json` to have a clean one generated on the next restart.
 * **Manual Updates:** This configuration file does **not** update automatically. When the map receives an update, please check back here for any new parameters to add to your file. If new parameters are missing, it will load their default hardcore values.
 
 ---
 
-## Advanced Customization: `Config.json` Parameters Explained
+# Advanced Customization: `Config.json` Parameters Explained
 
 If you want to fine-tune the gameplay mechanics beyond the presets, use the detailed explanations below.
 
-### `ConfigVersion`
+## `ConfigVersion`
 
 This is an internal version number for the config file. If you see a warning in your server logs about the config being outdated, it's because this version doesn't match the latest version in the mod. To fix this, simply delete your `Config.json` and restart the server to generate a new, updated one.
 
-### `isHeatBufferEnabled`
+## `isHeatBufferEnabled`
 
 This setting toggles the vanilla "heat buffer" mechanic, which allows players to build up a temporary resistance to cold.
 
 * **`0` or `false`**: The heat buffer mechanic is **disabled**.
 * **`1` or `true`**: The heat buffer mechanic is **enabled** (vanilla behavior).
 
-### `movementPenaltiesSettings`
+## `movementPenaltiesSettings`
 
 This section contains all settings related to penalties that affect a player's movement and injury animation level.
 
-#### `playerEnergyWaterBloodSettings`
+### `playerEnergyWaterBloodSettings`
 
 * **`isPenaltyEnabled`**: Toggles penalties from low character stats. When enabled, low blood, energy, or water will increase the player's "injury" level, making them move as if they were injured.
 
-#### `terrainSlopeSettings`
+### `terrainSlopeSettings`
 
 * **`isPenaltyEnabled`**: Toggles penalties from moving up or down steep terrain.
 * **`slope..._deg`**: These values are the **angle thresholds in degrees** at which the player's animation level increases. Higher angles result in more severe movement penalties.
   * `slopeUp...`: Penalties for moving **uphill**.
   * `slopeDown...`: Penalties for moving **downhill**.
 
-#### `weightSettings`
+### `weightSettings`
 
 * **`isPenaltyEnabled`**: Toggles penalties from carrying a heavy load.
 * **`loadPenaltyLevel..._g`**: These values are the **total character weight thresholds in grams** at which the player receives an increasing movement penalty.
   * `1000g` = `1kg`.
   * Default `Level 1` is **50kg**.
 
-### `weatherSettings`
+## `weatherSettings`
 
 This section controls the dynamic weather system.
 
